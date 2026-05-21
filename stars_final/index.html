@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STARS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-left">
+    <button class="icon-btn" onclick="toggleCategoryMenu()">
+      <svg viewBox="0 0 24 24">
+        <path d="M4 7h16"></path>
+        <path d="M4 12h16"></path>
+        <path d="M4 17h16"></path>
+      </svg>
+    </button>
+
+    <div id="categoryMenu" class="dropdown">
+      <a onclick="showPage('watches')">Saatler</a>
+      <a onclick="showPage('shoes')">Ayakkabılar</a>
+      <a onclick="showPage('bags')">Çantalar</a>
+      <a onclick="showPage('shirts')">Tişörtler</a>
+    </div>
+
+    <button class="icon-btn" onclick="toggleUserMenu()">
+      <svg viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4"></circle>
+        <path d="M4 21c1.8-4 5-6 8-6s6.2 2 8 6"></path>
+      </svg>
+    </button>
+
+    <div id="userMenu" class="dropdown user-dropdown">
+      <a onclick="showPage('login')">Giriş Yap</a>
+      <a onclick="showPage('register')">Kaydol</a>
+    </div>
+  </div>
+
+  <div class="brand">
+    <div class="premium-logo">
+      <div class="logo-ring"></div>
+      <svg viewBox="0 0 100 100">
+        <path d="M50 6L61 38L94 38L67 58L77 91L50 71L23 91L33 58L6 38L39 38L50 6Z"></path>
+      </svg>
+    </div>
+
+    <div class="brand-text">
+      <h1>STARS</h1>
+      <p>LUXURY STORE</p>
+    </div>
+  </div>
+</header>
+
+<button class="cart-float" onclick="showPage('cart')">
+🛒<span id="cartCount">0</span>
+</button>
+
+<section id="home" class="page active">
+<div class="hero">
+<div class="hero-content">
+<span class="discount-badge">SEÇİLİ ÜRÜNLERDE %50 İNDİRİM</span>
+<p class="small-title">Modern Luxury Store</p>
+<h1>Şıklığı sade bir yıldız gibi taşı.</h1>
+<p>Modern premium alışveriş deneyimi.</p>
+<button onclick="showPage('watches')">Koleksiyonu İncele</button>
+</div>
+</div>
+</section>
+
+<section id="watches" class="page"><div class="product-grid" id="watchProducts"></div></section>
+<section id="shoes" class="page"><div class="product-grid" id="shoeProducts"></div></section>
+<section id="bags" class="page"><div class="product-grid" id="bagProducts"></div></section>
+<section id="shirts" class="page"><div class="product-grid" id="shirtProducts"></div></section>
+
+<section id="login" class="page">
+<div class="form-box">
+<h2>Giriş Yap</h2>
+<input type="email" placeholder="E-posta">
+<input type="password" placeholder="Şifre">
+<button>Giriş Yap</button>
+</div>
+</section>
+
+<section id="register" class="page">
+<div class="form-box">
+<h2>Kaydol</h2>
+<input type="text" placeholder="Ad Soyad">
+<input type="email" placeholder="E-posta">
+<input type="password" placeholder="Şifre">
+<button>Kaydol</button>
+</div>
+</section>
+
+<section id="cart" class="page">
+<div class="cart-page">
+<h2>Sepetim</h2>
+<div id="cartItems" class="cart-list"></div>
+<div class="cart-summary">
+<h3>Toplam: <span id="cartTotal">₺0</span></h3>
+<button onclick="showCheckout()">İşlemi Tamamla</button>
+</div>
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
